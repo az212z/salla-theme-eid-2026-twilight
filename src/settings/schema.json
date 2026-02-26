@@ -1,0 +1,28 @@
+{
+  "settings": [
+    {
+      "id": "primary_color",
+      "type": "color",
+      "label": "اللون الرئيسي",
+      "default": "#f59e0b"
+    },
+    {
+      "id": "secondary_color",
+      "type": "color",
+      "label": "اللون الثانوي",
+      "default": "#22d3ee"
+    },
+    {
+      "id": "hero_title",
+      "type": "text",
+      "label": "عنوان البانر",
+      "default": "عروض عيد الفطر 2026"
+    },
+    {
+      "id": "hero_sub",
+      "type": "textarea",
+      "label": "وصف البانر",
+      "default": "واجهة احترافية لزيادة التحويل في موسم العيد"
+    }
+  ]
+}

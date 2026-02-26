@@ -1,0 +1,11 @@
+{
+  "name": "Eid Al-Fitr 2026 Twilight",
+  "slug": "eid-2026-twilight",
+  "version": "1.0.0",
+  "engine": "twilight",
+  "rtl": true,
+  "entry": {
+    "layout": "src/views/layouts/master.twig",
+    "home": "src/views/pages/home.twig"
+  }
+}

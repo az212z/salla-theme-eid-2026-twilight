@@ -1,0 +1,54 @@
+{% extends "src/views/layouts/master.twig" %}
+
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <span class="pill">EID AL-FITR 2026</span>
+    <h1>{{ settings.hero_title|default('عروض عيد الفطر 2026') }}</h1>
+    <p>{{ settings.hero_sub|default('واجهة احترافية لزيادة التحويل في موسم العيد') }}</p>
+    <a class="btn" href="#offers">{{ 'cta.shop'|t }}</a>
+    <div id="countdown" class="countdown"></div>
+  </div>
+</section>
+
+<section id="offers" class="section container">
+  <h2>{{ 'section.offers'|t }}</h2>
+  <div class="grid">
+    {% include "src/views/components/product/card.twig" with {
+      title: 'باقة العائلة',
+      description: 'منتجات مختارة للعيد',
+      old_price: '299',
+      price: '149'
+    } %}
+    {% include "src/views/components/product/card.twig" with {
+      title: 'هدايا الأطفال',
+      description: 'هدايا وتغليف عيدي',
+      old_price: '199',
+      price: '99'
+    } %}
+    {% include "src/views/components/product/card.twig" with {
+      title: 'ركن التجميل',
+      description: 'عروض خاصة للعيد',
+      old_price: '249',
+      price: '129'
+    } %}
+  </div>
+</section>
+
+<section id="bundles" class="section alt">
+  <div class="container">
+    <h2>{{ 'section.bundles'|t }}</h2>
+    <div class="grid">
+      <div class="card">الباقة الفضية</div>
+      <div class="card">الباقة الذهبية</div>
+      <div class="card">باقة VIP</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section container">
+  <h2>{{ 'section.faq'|t }}</h2>
+  <details><summary>متى تنتهي العروض؟</summary><p>عند نهاية المدة أو نفاد الكمية.</p></details>
+  <details><summary>هل يوجد شحن سريع؟</summary><p>نعم حسب المدينة.</p></details>
+</section>
+{% endblock %}
